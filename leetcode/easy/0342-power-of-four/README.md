@@ -50,19 +50,21 @@ Output: true
 
 **Language:** Java  
 **Runtime:** 0 ms  
-**Memory:** 41.5 MB  
-**Submitted:** 2026-12-28T05:28:32.739Z  
+**Memory:** 41.3 MB  
+**Submitted:** 2026-12-28T05:29:02.873Z  
 
 ```java
 class Solution {
     public boolean isPowerOfFour(int n) {
+        while(n>=0){
        if (n%4==0 || n==1){
         return true;
        }
         else{
             return false;
         }
-        
+        }
+     return false;   
     }
 }
 ```
