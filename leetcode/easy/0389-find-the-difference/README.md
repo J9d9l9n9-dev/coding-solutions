@@ -43,8 +43,8 @@ Output: "y"
 
 **Language:** Java  
 **Runtime:** 3 ms (beats 63.38%)  
-**Memory:** 42.6 MB (beats 49.07%)  
-**Submitted:** 2026-12-30T05:08:28.273Z  
+**Memory:** 42.4 MB (beats 89.11%)  
+**Submitted:** 2026-12-30T05:12:12.733Z  
 
 ```java
 class Solution {
@@ -53,8 +53,8 @@ class Solution {
         for (int i=0;i<s.length();i++){
             result=(char)(result ^ s.charAt(i));
         }
-        for (int i=0;i<t.length();i++){
-            result=(char)(result ^ t.charAt(i));
+        for (int j=0;j<t.length();j++){
+            result=(char)(result ^ t.charAt(j));
         }
         return result;
 
