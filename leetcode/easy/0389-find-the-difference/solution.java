@@ -4,8 +4,8 @@ class Solution {
         for (int i=0;i<s.length();i++){
             result=(char)(result ^ s.charAt(i));
         }
-        for (int i=0;i<t.length();i++){
-            result=(char)(result ^ t.charAt(i));
+        for (int j=0;j<t.length();j++){
+            result=(char)(result ^ t.charAt(j));
         }
         return result;
 
